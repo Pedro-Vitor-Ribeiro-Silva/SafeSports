@@ -30,6 +30,4 @@ public class agendamento {
     private LocalTime horario;
 
     private boolean pedidoAceito = false;
-
-
 }
